@@ -1,0 +1,424 @@
+[
+  {
+    "question": "___________ must be on guard to arm their operating systems with all available defense against attack",
+    "choices": [
+      "Programmers",
+      "System Administrators",
+      "System Analyst",
+      "Project Managers"
+    ],
+    "answer": "System Administrators"
+  },
+  {
+    "question": "“Recovery of essential and full services after attack” is described as _______.",
+    "choices": [
+      "Strategies for detecting attacks",
+      "Strategies for repelling attacks.",
+      "Strategies for limiting damage",
+      "Strategies to identify the attack"
+    ],
+    "answer": "Strategies for limiting damage"
+  },
+  {
+    "question": "Which of the given is an example strategy of the key property “Recognition of attack and damage”?",
+    "choices": [
+      "intrusion recognition patterns",
+      "intrusion detection",
+      "authentication",
+      "access controls"
+    ],
+    "answer": "intrusion detection"
+  },
+  {
+    "question": "What is the “ease of protection” of a LAN connected without Internet?",
+    "choices": [
+      "High",
+      "low",
+      "none of these",
+      "Medium"
+    ],
+    "answer": "Medium"
+  },
+  {
+    "question": "_________  is one in which a malicious hacker takes over computers via the internet and causes them  to flood a target site with demands for data and other small tasks  causing a computer to perform repeated unproductive task.",
+    "choices": [
+      "Denial of Service (DoS) attack",
+      "Browsing",
+      "Wire Tapping",
+      "Trap doors"
+    ],
+    "answer": "Denial of Service (DoS) attack"
+  },
+  {
+    "question": "Refers to the use of discarded materials such as disks, CDs, printout, etc., to enter the system legally.",
+    "choices": [
+      "Wire Tapping",
+      "Trash Collection",
+      "Trap doors",
+      "Denial of Service (DoS) attack"
+    ],
+    "answer": "Trash Collection"
+  },
+  {
+    "question": "Infects the boot record, the system area of a floppy disk or a hard drive.",
+    "choices": [
+      "Boot sector virus",
+      "Macro virus",
+      "File infector virus",
+      "Trojan horse virus"
+    ],
+    "answer": "Boot sector virus"
+  },
+  {
+    "question": "The more complex and powerful the ________, the more likely it is to have vulnerabilities to attack.",
+    "choices": [
+      "operating System",
+      "application software",
+      "anti-virus",
+      "BIOS"
+    ],
+    "answer": "operating System"
+  },
+  {
+    "question": "Which of the given is an example strategy of the key property “Resistance to attacks”?",
+    "choices": [
+      "authentication",
+      "intrusion detecting",
+      "intrusion recognition patterns",
+      "contingency planning"
+    ],
+    "answer": "authentication"
+  },
+  {
+    "question": "Which among the given is not a vulnerability of a single computer without e-mail or internet?",
+    "choices": [
+      "compromised passwords",
+      "Sniffers",
+      "none of the these",
+      "viruses"
+    ],
+    "answer": "Sniffers"
+  },
+  {
+    "question": "virus” is a vulnerability of which configuration?",
+    "choices": [
+      "all of these",
+      "Single Computer (without E-mail or internet)",
+      "LAN connected with internet",
+      "Laptop with E-mail"
+    ],
+    "answer": "all of these"
+  },
+  {
+    "question": "Any breach of security or modification of data that was not the result of a planned intrusion.",
+    "choices": [
+      "all of the above",
+      "trap door",
+      "intentional intrusions",
+      "unintentional intrusions"
+    ],
+    "answer": "unintentional intrusions"
+  },
+  {
+    "question": "Which of the given is an example of unintentional attack?",
+    "choices": [
+      "Brute force attack",
+      "Hardware malfunction",
+      "Wiretapping",
+      "Phishing"
+    ],
+    "answer": "Hardware malfunction"
+  },
+  {
+    "question": "is the act of disguising a communication from an unknown source as being from a known, trusted source",
+    "choices": [
+      "Blended Threat",
+      "Sniffers",
+      "Spoofing",
+      "Spyware"
+    ],
+    "answer": "Spoofing"
+  },
+  {
+    "question": "Security breach is a gap in system security that can be malicious or not.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Which of the following example strategies does not belong to the key property “Recover of essential and full services after attack”?",
+    "choices": [
+      "authentication",
+      "encryption",
+      "intrusion detection",
+      "all of these"
+    ],
+    "answer": "all of these"
+  },
+  {
+    "question": "Which among the given is a vulnerability of a LAN connected without internet?",
+    "choices": [
+      "Web Servers",
+      "Email",
+      "Sniffers",
+      "FTP"
+    ],
+    "answer": "Sniffers"
+  },
+  {
+    "question": "Vishing is a type of phishing that involves the use of short messages service (SMS) texting.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "What is the “ease of protection” of a single computer without e-mail or internet?",
+    "choices": [
+      "low",
+      "High",
+      "none of these",
+      "medium"
+    ],
+    "answer": "High"
+  },
+  {
+    "question": "What is the “Relative risk” of a LAN connected with internet?",
+    "choices": [
+      "none of these",
+      "High",
+      "low",
+      "medium"
+    ],
+    "answer": "High"
+  },
+  {
+    "question": "Which among the given is not a vulnerability of a LAN connected without internet?",
+    "choices": [
+      "spoofing",
+      "E-mail",
+      "Sniffers",
+      "Viruses"
+    ],
+    "answer": "E-mail"
+  },
+  {
+    "question": "These refer to entering systems by guessing authentic passwords.",
+    "choices": [
+      "Browsing",
+      "Phishing",
+      "Trap Doors",
+      "Repeated trials"
+    ],
+    "answer": "Repeated trials"
+  },
+  {
+    "question": "A type of virus which is triggered by a certain event like keystroke",
+    "choices": [
+      "Trojan virus",
+      "Logic Bomb",
+      "Time bomb",
+      "Key bomb"
+    ],
+    "answer": "Logic Bomb"
+  },
+  {
+    "question": "__________ are programs that reside on computers attached to the network.",
+    "choices": [
+      "none of the these",
+      "Brute force attack",
+      "Rootkits",
+      "Phishing"
+    ],
+    "answer": "none of the these"
+  },
+  {
+    "question": "Spear-phishing is variation of phishing In which the phishier sends fake emails to a certain employee of an organization.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Boot sector virus infects the boot record, the system area of a floppy disk or a hard drive.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "__________ plays a key role in computer system security.",
+    "choices": [
+      "MS Word",
+      "Operating System",
+      "Driver",
+      "Application Software"
+    ],
+    "answer": "Operating System"
+  },
+  {
+    "question": "infects both the boot record and program files, making them especially difficult to repair.",
+    "choices": [
+      "Master virus",
+      "Boot sector Virus",
+      "Master boot record virus",
+      "Multipartite virus"
+    ],
+    "answer": "Multipartite virus"
+  },
+  {
+    "question": "Logic Bomb is a destructive program that can be triggered by a keystroke or connection with the Internet",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Snoopers are programs that reside on computers attached to the network.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Any vulnerability at the _________ level opens the entire system to attack.",
+    "choices": [
+      "user interface",
+      "utility",
+      "operating system",
+      "keyboard"
+    ],
+    "answer": "operating system"
+  },
+  {
+    "question": "Which of the configurations is vulnerable to “Spoofing”?",
+    "choices": [
+      "LAN connected with or without Internet",
+      "Laptop without Internet",
+      "Desktop Computer without internet",
+      "Desktop Computer without E-mail"
+    ],
+    "answer": "LAN connected with or without Internet"
+  },
+  {
+    "question": "Small programs written to alter the way a computer operates, without permission of the user.",
+    "choices": [
+      "integrity checking",
+      "anti-virus",
+      "encryption",
+      "Virus"
+    ],
+    "answer": "Virus"
+  },
+  {
+    "question": "Ransomware is a malware that demands a fee or ransom.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Which among the given is a vulnerability of a LAN connected with internet?",
+    "choices": [
+      "E-mail",
+      "all of these",
+      "Viruses",
+      "Spoofing"
+    ],
+    "answer": "all of these"
+  },
+  {
+    "question": "Malicious or not, a breach of security severely damages the system’s credibility",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Which of the configurations is vulnerable to “Sniffers”?",
+    "choices": [
+      "Desktop Computer without E-mail",
+      "Desktop Computer without internet",
+      "LAN connected with or without Internet",
+      "Laptop without Internet"
+    ],
+    "answer": "LAN connected with or without Internet"
+  },
+  {
+    "question": "What is the “ease of protection” of a LAN connected with internet?",
+    "choices": [
+      "none of these",
+      "low",
+      "high",
+      "medium"
+    ],
+    "answer": "low"
+  },
+  {
+    "question": "Computer “Virus” is a vulnerability of Single Computer (without E-mail or internet)",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Which of the following example strategies does not belong to the key property “Resistance to attacks”?",
+    "choices": [
+      "access controls",
+      "encryption",
+      "intrusion detection",
+      "authentication"
+    ],
+    "answer": "intrusion detection"
+  },
+  {
+    "question": "Infects files on the computer, normally executable files (.exe and .com) commonly found on Microsoft operating systems.",
+    "choices": [
+      "Boot sector virus",
+      "File replication virus",
+      "File infector virus",
+      "Master Boot record virus"
+    ],
+    "answer": "File infector virus"
+  },
+  {
+    "question": "These refers to an unspecified and undocumented entry point to the system.",
+    "choices": [
+      "Trap doors",
+      "Wire Tapping",
+      "Repeated trials",
+      "Browsing"
+    ],
+    "answer": "Trap doors"
+  },
+  {
+    "question": "This infects the boot record of a disk, saving a legitimate copy of the master boot record in a different location on the volume.",
+    "choices": [
+      "Master record virus",
+      "Master boot record virus",
+      "Boot sector virus",
+      "File infector virus"
+    ],
+    "answer": "Master boot record virus"
+  },
+  {
+    "question": "Which of the following example strategies does not belong to the key property “Recovery of essential and full services after attack”?",
+    "choices": [
+      "system backup and restoration",
+      "contingency planning",
+      "data replication",
+      "authentication"
+    ],
+    "answer": "authentication"
+  }
+]

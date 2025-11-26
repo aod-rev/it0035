@@ -1,0 +1,344 @@
+[
+  {
+    "question": "It provides the bulk of secondary storage for modern computer systems.",
+    "choices": [
+      "RAM",
+      "Cache memory",
+      "Magnetic Disk",
+      "Registers"
+    ],
+    "answer": "Magnetic Disk"
+  },
+  {
+    "question": "Each disk platter has a flat _______ shape, like a phonograoh record.",
+    "choices": [
+      "circular",
+      "square",
+      "oval",
+      "triangular"
+    ],
+    "answer": "circular"
+  },
+  {
+    "question": "Modern disks are addressed as large one-dimensional arrays of logical blocks, where the ______ is the smallest unit of transfer.",
+    "choices": [
+      "logical block",
+      "local block",
+      "sector block",
+      "physical block"
+    ],
+    "answer": "logical block"
+  },
+  {
+    "question": "The size of a logical block is usually ____ bytes.",
+    "choices": [
+      "64",
+      "512",
+      "125",
+      "215"
+    ],
+    "answer": "512"
+  },
+  {
+    "question": "It is a way to read and write data on disks, where the density of bits (bits/unit length) per track is uniform.",
+    "choices": [
+      "Constant Line Velocity",
+      "Constant Circular Velocity",
+      "Constant Angular Velocity",
+      "Constant Linear Velocity"
+    ],
+    "answer": "Constant Linear Velocity"
+  },
+  {
+    "question": "It is the time it takes to actually transfer data between disk and main memory.",
+    "choices": [
+      "Latency Time",
+      "Transfer time",
+      "Rotation time",
+      "Seek time"
+    ],
+    "answer": "Transfer time"
+  },
+  {
+    "question": "SCAN disk scheduling algorithm is sometimes called the elevator algorithm",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The Shortest Seek Time First disk scheduling selects the request with the minimum seek time from the current head position.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The Look disk scheduling selects the request with the minimum seek time from the current head position.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Since most jobs depend heavily on the disk for loading and input and output files, it is important that disk service be as fast as possible.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "In C-SCAN scheduling, when it reaches the other end, it immediately returns to the beginning of the disk without servicing any requests on the return trip.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 98, 53, 22, 16, 24. Consider that the read write head is positioned at location 32. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing C-SCAN (going lower tracks direction), what is the shortest distance between 2 tracks?",
+    "choices": [
+      "1 track",
+      "4 tracks",
+      "2 tracks",
+      "3 tracks"
+    ],
+    "answer": "1 track"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing LOOK (going lower tracks direction), what is the first served track request?",
+    "choices": [
+      "24 tracks",
+      "61 tracks",
+      "53 tracks",
+      "16 tracks"
+    ],
+    "answer": "24 tracks"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing C-LOOK (going lower tracks direction), how many THM?",
+    "choices": [
+      "43 tracks",
+      "48 tracks",
+      "54 tracks",
+      "59 tracks"
+    ],
+    "answer": "54 tracks"
+  },
+  {
+    "question": "The main requirement of secondary storage is to be able to store very large amount of data _______",
+    "choices": [
+      "permanently",
+      "temporarily",
+      "everyday",
+      "sometime"
+    ],
+    "answer": "permanently"
+  },
+  {
+    "question": "______ are rigid metal or glass platters covered with magnetic recording material.",
+    "choices": [
+      "Disks",
+      "Video tape",
+      "Flash Drive",
+      "Compact Disc"
+    ],
+    "answer": "Disks"
+  },
+  {
+    "question": "A typical hard disk have a rotation speed from __",
+    "choices": [
+      "500 to 1200",
+      "4500 to 7200",
+      "3500 to 7200",
+      "3500 to 6200"
+    ],
+    "answer": "4500 to 7200"
+  },
+  {
+    "question": "An incident where the head contacts the disk surface, the head will scrape the recording medium off the disk.",
+    "choices": [
+      "Head bang",
+      "Head crashes",
+      "Head accident",
+      "Head crushes"
+    ],
+    "answer": "Head crashes"
+  },
+  {
+    "question": "It is a way to read and write data on disks, where the number of bits per track is uniform (constant number of sectors).",
+    "choices": [
+      "Constant Linear Velocity",
+      "Constant Line Velocity",
+      "Constant Angle Velocity",
+      "Constant Angular Velocity"
+    ],
+    "answer": "Constant Angular Velocity"
+  },
+  {
+    "question": "The Shortest Seek Time First disk scheduling selects the request with the maximum seek time from the current head position.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "C-SCAN scheduling essentially treats the disk as though it were circular where the last track is adjacent to the first one.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing SCAN (heading towards 0 point), how many THM?",
+    "choices": [
+      "48 tracks",
+      "49 tracks",
+      "99 tracks",
+      "98 tracks"
+    ],
+    "answer": "49 tracks"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing C-SCAN (going lower tracks direction), how many THM?",
+    "choices": [
+      "156 tracks",
+      "194 tracks",
+      "175 tracks",
+      "130 tracks"
+    ],
+    "answer": "194 tracks"
+  },
+  {
+    "question": "The system stores information by recording it ______ on the sector under the read-write head.",
+    "choices": [
+      "mentally",
+      "magnetically",
+      "mechanically",
+      "logically"
+    ],
+    "answer": "magnetically"
+  },
+  {
+    "question": "A ________ movable-head system has only one read-write head per surface and the system moves the head to access a particular track",
+    "choices": [
+      "Fixed-Head System",
+      "Movable-Joint System",
+      "Movable-Head system",
+      "Rotational-head system"
+    ],
+    "answer": "Movable-Head system"
+  },
+  {
+    "question": "Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 98, 53, 22, 16, 24. Consider that the read write head is positioned at location 32. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing SCAN, what is the first served track request?",
+    "choices": [
+      "track 24",
+      "track 0",
+      "track 99",
+      "track 56"
+    ],
+    "answer": "track 24"
+  },
+  {
+    "question": "LOOK disk scheduling algorithm is sometimes called the elevator algorithm",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 98, 53, 22, 16, 24. Consider that the read write head is positioned at location 32. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing SSTF, what is the last served track request?",
+    "choices": [
+      "track 0",
+      "track 1",
+      "track 99",
+      "track 98"
+    ],
+    "answer": "track 98"
+  },
+  {
+    "question": "It is the time it takes for the sector to rotate under the head.",
+    "choices": [
+      "Transfer Time",
+      "Seek time",
+      "Latency time",
+      "Rotation time"
+    ],
+    "answer": "Latency time"
+  },
+  {
+    "question": "The First Come First Served disk scheduling selects the request according to the order in the disk queue",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing SCAN (heading towards 0 point), what is the first served track from the initial head position?",
+    "choices": [
+      "track 24",
+      "track 99",
+      "track 0",
+      "track 1"
+    ],
+    "answer": "track 0"
+  },
+  {
+    "question": "_______ was used as an early secondary-storage medium, but the access time is much slower than for disks.",
+    "choices": [
+      "Magnetic Tape",
+      "electrical tape",
+      "video tape",
+      "Magnetism tape"
+    ],
+    "answer": "Magnetic Tape"
+  },
+  {
+    "question": "One or more blocks that are unreadable or not writable",
+    "choices": [
+      "Bad block",
+      "Bug block",
+      "Closed block",
+      "Boot block"
+    ],
+    "answer": "Bad block"
+  },
+  {
+    "question": "Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 98, 53, 22, 16, 24. Consider that the read write head is positioned at location 32. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing C-LOOK (going higher tracks direction), how many THM?",
+    "choices": [
+      "148 tracks",
+      "146 tracks",
+      "159 tracks",
+      "156 tracks"
+    ],
+    "answer": "156 tracks"
+  },
+  {
+    "question": "Which of the given is considered aspects of disk management for which an operating system is responsible.",
+    "choices": [
+      "disk formatting",
+      "Bad-block recovery",
+      "Booting from disk",
+      "all of these"
+    ],
+    "answer": "all of these"
+  },
+  {
+    "question": "Directions: Given the following track requests in the disk queue compute for the total head movement (THM) of the R/W Head 39, 14, 38, 17. Consider that the read write head is positioned at location 10. Compute for the total head movement for a 100 (0 - 99) track disk for each disk scheduling algorithm.\n \nUsing C-LOOK (going higher tracks direction), how many THM?",
+    "choices": [
+      "59 tracks",
+      "29 tracks",
+      "18 tracks",
+      "48 tracks"
+    ],
+    "answer": "29 tracks"
+  }
+]

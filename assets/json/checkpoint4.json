@@ -1,0 +1,430 @@
+[
+  {
+    "question": "In lazy swapping, the OS swaps only the necessary pages into memory.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "This bit is set to ____ to indicate that a corresponding page is in secondary storage.",
+    "choices": [
+      "valid",
+      "unknown",
+      "validated",
+      "invalid"
+    ],
+    "answer": "invalid"
+  },
+  {
+    "question": "In__________ demanding paging, the system never bring a page into memory until it is required.",
+    "choices": [
+      "dirty",
+      "safe",
+      "pure",
+      "clear"
+    ],
+    "answer": "pure"
+  },
+  {
+    "question": "Page replacement takes the following approach:",
+    "choices": [
+      "If no frames is free, the system finds one that is currently being used and frees it",
+      "If a frame is free, the system finds one that is currently being used and frees it.",
+      "If a frames is free, the system finds one that is not used and uses it",
+      "If no frames is free, the system finds one that is not used and uses it"
+    ],
+    "answer": "If no frames is free, the system finds one that is currently being used and frees it"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n1 3 0 3 5 6 3\nUsing First-In-First-Out (FIFO) algorithm, the number of page faults is ________.",
+    "choices": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "answer": "6"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n1  3  0  3  5  6  3\nUsing First-In-First-Out (FIFO) algorithm, the number of page faults is ________.",
+    "choices": [
+      "7",
+      "8",
+      "6",
+      "5"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n1  3  0  3  5  6  3\n \nUsing First-In-First-Out (FIFO) algorithm, the number of page hits is ________.",
+    "choices": [
+      "4",
+      "1",
+      "3",
+      "2"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n1  3  0  3  5  6  3\n \nUsing OPTIMAL algorithm, the number of hits is ________.",
+    "choices": [
+      "9",
+      "8",
+      "2",
+      "1"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing OPTIMAL algorithm, the number of page hits is ________.",
+    "choices": [
+      "13",
+      "12",
+      "14",
+      "11"
+    ],
+    "answer": "11"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 5 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing First-In-First-Out (FIFO) algorithm, the number of page faults is ________.",
+    "choices": [
+      "7",
+      "10",
+      "9",
+      "8"
+    ],
+    "answer": "9"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n9  5  7  9  1  1  4  8  0  1  0  2  7\n \nUsing First-In-First-Out (FIFO) algorithm, the number of page faults is ________.",
+    "choices": [
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": "9"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n9  5  7  9  1  1  4  8  0  1  0  2  7\n \nUsing OPTIMAL algorithm, the number of page hits is ________.",
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "This occurs if there is a need to transfer a page from disk to memory but there is no memory space available",
+    "choices": [
+      "Memory is overloading",
+      "memory is overflowing",
+      "memory is over-allocated",
+      "memory is overpopulated"
+    ],
+    "answer": "memory is over-allocated"
+  },
+  {
+    "question": "Which is not a part of the page fault service routine?",
+    "choices": [
+      "find a free frame",
+      "If there is a free frame discard it",
+      "restart the user process",
+      "shutdown the user process"
+    ],
+    "answer": "If there is a free frame discard it"
+  },
+  {
+    "question": "Multi programming allows to keep many processes in memory simultaneously",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Modify bit is also known as dirty bit.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n1  3  0  3  5  6  3\nUsing OPTIMAL algorithm, the number of page faults is ________.",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n1  3  0  3  5  6  3\nUsing Least Recently Used (LRU) algorithm, the number of page faults is ________.",
+    "choices": [
+      "4",
+      "5",
+      "7",
+      "6"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n1  3  0  3  5  6  3\n \nUsing Least Recently Used (LRU) algorithm, the number of page faults is ________.",
+    "choices": [
+      "4",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 5 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing First-In-First-Out (FIFO) algorithm, the number of page hits is ________.",
+    "choices": [
+      "10",
+      "13",
+      "12",
+      "11"
+    ],
+    "answer": "11"
+  },
+  {
+    "question": "_______ is the additional bit in the page table of demand-paging system.",
+    "choices": [
+      "Open-closed bit",
+      "None of these",
+      "Free-used bit",
+      "Valid-invalid bit"
+    ],
+    "answer": "Valid-invalid bit"
+  },
+  {
+    "question": "The effectiveness of the demand paging is based on a property of computer programs called the _______.",
+    "choices": [
+      "globality of reference",
+      "locality of reference",
+      "publicity of reference",
+      "privacy of reference"
+    ],
+    "answer": "locality of reference"
+  },
+  {
+    "question": "Over-allocated memory occurs if there is a need to transfer a page from disk to memory but there is ____ memory space available",
+    "choices": [
+      "big",
+      "free",
+      "huge",
+      "no"
+    ],
+    "answer": "no"
+  },
+  {
+    "question": "Virtual memory is the separation of user logical memory from physical memory",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The memory is over allocated when there is a need to transfer a page from disk to memory but there is no memory space available",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Virtual memory is a technique that frees programmers from the concerns of memory-storage limitations",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n1  3  0  3  5  6  3\nUsing Least Recently Used (LRU) algorithm, the number of hits is ________",
+    "choices": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n1  3  0  3  5  6  3\n \nUsing Least Recently Used (LRU) algorithm, the number of hits is ________.",
+    "choices": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "A portion of the ___________ is acting as a virtual memory",
+    "choices": [
+      "cache memory",
+      "hard disk",
+      "executable",
+      "RAM"
+    ],
+    "answer": "hard disk"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n1  3  0  3  5  6  3\nUsing First-In-First-Out (FIFO) algorithm, the number of page hits is ________.",
+    "choices": [
+      "2",
+      "12",
+      "13",
+      "1"
+    ],
+    "answer": "1"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing Least Recently Used (LRU) algorithm, the number of page faults is ________.",
+    "choices": [
+      "11",
+      "13",
+      "12",
+      "10"
+    ],
+    "answer": "12"
+  },
+  {
+    "question": "In this scheme, the operating system removes or replaces one of the existing pages in memory to give away for the incoming page.",
+    "choices": [
+      "Page replacement",
+      "Page hit",
+      "page memory",
+      "Page fault"
+    ],
+    "answer": "Page replacement"
+  },
+  {
+    "question": "One major advantage of virtual memory is that programs can be ________ than physical memory.",
+    "choices": [
+      "smaller",
+      "larger",
+      "shorter",
+      "reduced"
+    ],
+    "answer": "larger"
+  },
+  {
+    "question": "If a process tries to use a page that is not in physical memory, then a page bug will occur.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n1  3  0  3  5  6  3\n \nUsing OPTIMAL algorithm, the number of page faults is ________.",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": "5"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 5 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing OPTIMAL algorithm, the number of page faults is ________.",
+    "choices": [
+      "7",
+      "12",
+      "13",
+      "8"
+    ],
+    "answer": "7"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 4 frames in the following page replacement algorithms.\n \n9  5  7  9  1  1  4  8  0  1  0  2  7\n \nUsing First-In-First-Out (FIFO) algorithm, the number of page hits is ________.",
+    "choices": [
+      "11",
+      "6",
+      "4",
+      "9"
+    ],
+    "answer": "4"
+  },
+  {
+    "question": "This bit is set to ____ to indicate that a corresponding page is in memory.",
+    "choices": [
+      "validated",
+      "invalid",
+      "valid",
+      "unknown"
+    ],
+    "answer": "valid"
+  },
+  {
+    "question": "In virtual memory, programs can be greater than ____________ memory.",
+    "choices": [
+      "physical",
+      "logical",
+      "executable",
+      "cache"
+    ],
+    "answer": "physical"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 3 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing Least Recently Used (LRU) algorithm, the number of hits is ________.",
+    "choices": [
+      "10",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": "8"
+  },
+  {
+    "question": "The principle of locality of reference ensures that programs do not access a new page of memory with each instruction execution.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The effectiveness of the demand paging is based on a property of computer programs called the locality of reference.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "In demand paging system, there is an additional bit in the page table which is the valid-invalid bit",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "This bit is set to valid to indicate that a corresponding page is in memory.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Directions: Solve the given reference string below using 5 frames in the following page replacement algorithms.\n \n7  0   1   2  0  3  0  4  2  3  0  3   2  1  2  0  1   7  0  1\n \nUsing Least Recently Used (LRU) algorithm, the number of hits is ________.",
+    "choices": [
+      "13",
+      "8",
+      "7",
+      "12"
+    ],
+    "answer": "13"
+  }
+]

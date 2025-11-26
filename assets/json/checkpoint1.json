@@ -1,0 +1,400 @@
+[
+  {
+    "question": "This refers to a text-based type of user interface.",
+    "choices": [
+      "Graphical User Interface",
+      "Menu-based Interface",
+      "Command Line Interface",
+      "Batch-based Interface"
+    ],
+    "answer": "Command Line Interface"
+  },
+  {
+    "question": "________Operating System is an OS intended to serve real-time systems/applications that process data as it comes in, mostly without buffer delay.",
+    "choices": [
+      "Real Time",
+      "Handheld",
+      "Network",
+      "Distributed"
+    ],
+    "answer": "Real Time"
+  },
+  {
+    "question": "Users are the one who utilize a computer or network service trying to solve different problems.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Using the computer hardware in an efficient manner is one of the goals of OS.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Kernel acts like bridge between application and computer hardware.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Android is an example of Handheld OS.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Operating systems made available in source-code format which has copyleft is called __________________",
+    "choices": [
+      "BIOS",
+      "Free OS",
+      "Open-source OS",
+      "Proprietary OS"
+    ],
+    "answer": "Open-source OS"
+  },
+  {
+    "question": "In Asymmetric multiprocessing, all processors are considered peers.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Hardware interrupt is a signal created and sent to the CPU that is caused by some action taken by a software.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Increased throughput means increasing the number of processor, expect to get more work done in more time.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "This refers to a non-interactive user interface, where the user specifies all the details of the batch job in advance to batch processing, and receives the output when all the processing is done.",
+    "choices": [
+      "Menu-based Interface",
+      "Batch-Based OS",
+      "Command Line Interface",
+      "Graphical User Interface"
+    ],
+    "answer": "Batch-Based OS"
+  },
+  {
+    "question": "A software that controls and coordinates the use of the hardware among the various application programs for the various users.",
+    "choices": [
+      "Operating System",
+      "Application software",
+      "Application Programs",
+      "Driver"
+    ],
+    "answer": "Operating System"
+  },
+  {
+    "question": "_______ Operating System runs on a server and provides the server the capability to manage data, users, groups, security, applications, and other networking functions.",
+    "choices": [
+      "Network",
+      "Batch",
+      "Real time",
+      "Distributed"
+    ],
+    "answer": "Network"
+  },
+  {
+    "question": "Execute user programs and make solving user problems easier is one of the goals of OS.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The OS manages the different computer resources such as CPU time, memory space, file storage space, I/O devices, etc. and allocates them to different application programs and users.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Time-sharing OS creates an interactive environment.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Cloud services offered are available via the Internet.",
+    "choices": [
+      "Hybrid Cloud",
+      "Public Cloud",
+      "Private Cloud",
+      "Virtual Cloud"
+    ],
+    "answer": "Public Cloud"
+  },
+  {
+    "question": "In computer system organization, the I/O devices and the CPU both execute one at a time.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Each device controller does not have local buffer",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "User can use computer even without an operating system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Distributed system is also known as loosely coupled system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "It is a technology that allows OS to run as applications within other operating system.",
+    "choices": [
+      "Operating System",
+      "Clustered System",
+      "Distributed System",
+      "Virtualization"
+    ],
+    "answer": "Virtualization"
+  },
+  {
+    "question": "Operating system is what type of software?",
+    "choices": [
+      "Application",
+      "Utility",
+      "System",
+      "Program"
+    ],
+    "answer": "System"
+  },
+  {
+    "question": "Refers to computing on handheld smartphones and tablet computers",
+    "choices": [
+      "Cloud",
+      "Mobile",
+      "Calculator",
+      "Desktop"
+    ],
+    "answer": "Mobile"
+  },
+  {
+    "question": "_____is a program that loads and starts the boot time tasks and processes of an OS.",
+    "choices": [
+      "Bootloader",
+      "Powerboot",
+      "BIOS",
+      "Kernel"
+    ],
+    "answer": "Bootloader"
+  },
+  {
+    "question": "__________ is a program that acts as an interface or intermediary between the computer user and computer hardware",
+    "choices": [
+      "Application Software",
+      "Java",
+      "Operating System",
+      "Driver"
+    ],
+    "answer": "Operating System"
+  },
+  {
+    "question": "Which is not an example of application software?",
+    "choices": [
+      "MS word",
+      "NotePad",
+      "Windows 10",
+      "Sticky Note"
+    ],
+    "answer": "Windows 10"
+  },
+  {
+    "question": "Refers to computing on handheld smartphones and tablet computers.",
+    "choices": [
+      "Virtual Computing",
+      "Cloud Computing",
+      "Client-server",
+      "Mobile Computing"
+    ],
+    "answer": "Mobile Computing"
+  },
+  {
+    "question": "The I/O devices and the CPU both execute concurrently.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "In program execution, the OS must have the capability to load a program into ________ and execute that program.",
+    "choices": [
+      "Memory",
+      "Hard Disk",
+      "Directories",
+      "Data"
+    ],
+    "answer": "Memory"
+  },
+  {
+    "question": "Kernel is the first program that loads after the bootloader.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The user of a Batch Operating System has direct interaction with the computer.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "Time-sharing is also known as multitasking.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "In computer system operation, each device controller has a local buffer.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Asymmetric clustering has one machine in hot-standby mode.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Computer user is one of the components of computer system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The OS is not responsible for reading and/or writing data from I/O devices such as disks, tapes, printers, keyboards, etc.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "False"
+  },
+  {
+    "question": "A type of interrupt handling in which the OS sends signal to each devices asking if they have a request.",
+    "choices": [
+      "Calling",
+      "Forwarding",
+      "Vectored interrupt system",
+      "Polling"
+    ],
+    "answer": "Polling"
+  },
+  {
+    "question": "Cloud refers to servers that are accessed over the Internet",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "The device controllers use a/n ________ to inform the CPU that I/O operation is completed.",
+    "choices": [
+      "disturb",
+      "buffer",
+      "link",
+      "interrupt"
+    ],
+    "answer": "interrupt"
+  },
+  {
+    "question": "Google Apps and Dropbox are examples of SaaS.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "Cloud computing is an example of distributed system",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  },
+  {
+    "question": "It alerts the processor temporarily to a high priority process requiring interruption of the current working process and then return to its previous task.",
+    "choices": [
+      "Bug",
+      "Disturb",
+      "Link",
+      "Interrupt"
+    ],
+    "answer": "Interrupt"
+  },
+  {
+    "question": "Also known as parallel-system or multicore.",
+    "choices": [
+      "Multi-Threading",
+      "Multipurpose System",
+      "Multiprocessor System",
+      "Multi-Tasking"
+    ],
+    "answer": "Multiprocessor System"
+  },
+  {
+    "question": "Buffer is a region of memory used to temporarily hold data while it is being moved from one place to another.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "answer": "True"
+  }
+]
